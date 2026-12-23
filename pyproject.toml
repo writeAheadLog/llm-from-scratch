@@ -30,8 +30,8 @@ dependencies = [
   "pytest>=8.3.5",
 ]
 
-[tool.uv.sources]
-llms-from-scratch = { workspace = true }
+[tool.uv]
+package = false
 
 [dependency-groups]
 dev = [
@@ -66,10 +66,3 @@ ignore = [
     "C406", "E226", "E402", "E702", "E703",
     "E722", "E731", "E741"
 ]
-
-# `llms_from_scratch` PyPI package
-[tool.setuptools]
-package-dir = {"" = "pkg"}
-
-[tool.setuptools.packages.find]
-where = ["pkg"]
